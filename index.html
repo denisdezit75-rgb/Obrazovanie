@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Технологии цифрового образования — Дежит Д. М.</title>
+<meta name="claude:search" content="Учебный сайт по дисциплине «Технологии цифрового образования»: подробный доклад с раскрывающимися разделами, слайд-презентация с навигацией и интерактивный тест с подсчётом баллов. Автор — Дежит Денис Мартович. Тёмная и светлая тема.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7fb;--card:#fff;--tx:#1b2033;--mut:#5d6580;--ac:#4f46e5;--ac2:#06b6d4;--bd:#e2e5f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1220;--card:#181c30;--tx:#e8eaf6;--mut:#9aa3c7;--ac:#8b85ff;--ac2:#22d3ee;--bd:#2a3050}}
+:root[data-theme="dark"]{--bg:#0f1220;--card:#181c30;--tx:#e8eaf6;--mut:#9aa3c7;--ac:#8b85ff;--ac2:#22d3ee;--bd:#2a3050}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;padding:28px 18px 22px;text-align:center}
+header h1{margin:0 0 6px;font-size:clamp(22px,5vw,36px)}
+header p{margin:2px 0;opacity:.95}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;justify-content:center;padding:10px;background:var(--bg);border-bottom:1px solid var(--bd);flex-wrap:wrap}
+nav button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:9px 16px;border-radius:999px;font:inherit;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{max-width:860px;margin:0 auto;padding:18px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 18px;margin:12px 0}
+h2{margin:6px 0 10px}h3{margin:0}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin:10px 0;padding:4px 16px}
+summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none}
+summary::before{content:"▸ ";color:var(--ac)}details[open] summary::before{content:"▾ "}
+.tag{display:inline-block;background:var(--ac);color:#fff;border-radius:8px;padding:1px 9px;font-size:13px;margin-right:6px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--bd);padding:8px;text-align:left;vertical-align:top}
+.sc{overflow-x:auto}
+input[type=text]{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.stage{background:linear-gradient(135deg,var(--card),var(--bg));border:1px solid var(--bd);border-radius:18px;padding:24px 22px;min-height:300px}
+.stage h2{color:var(--ac);font-size:clamp(20px,4.5vw,30px)}
+.stage li{margin:7px 0}
+.ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}
+.btn{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10px 18px;font:inherit;cursor:pointer}
+.btn:disabled{opacity:.4}
+.bar{height:6px;background:var(--bd);border-radius:6px;overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;background:var(--ac2);width:0;transition:width .3s}
+.opt{display:block;width:100%;text-align:left;margin:7px 0;padding:11px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
+.opt.ok{background:#16a34a;color:#fff;border-color:#16a34a}.opt.no{background:#dc2626;color:#fff;border-color:#dc2626}
+footer{text-align:center;color:var(--mut);padding:24px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Технологии цифрового образования</h1>
+<p>Доклад · Презентация · Интерактивный тест</p>
+<p><b>Автор: Дежит Денис Мартович</b></p>
+</header>
+<nav id="nav">
+<button class="on" data-t="rep">📄 Доклад</button>
+<button data-t="sl">🖥 Презентация</button>
+<button data-t="qz">🧠 Тест</button>
+<button data-t="gl">📚 Глоссарий</button>
+</nav>
+<main>
+
+<section id="rep" class="on">
+<h2>Доклад: цифровые технологии в образовании</h2>
+<div class="card">Нажимайте на разделы, чтобы раскрыть их. <button class="btn" onclick="document.querySelectorAll('#rep details').forEach(d=>d.open=true)">Раскрыть все</button> <button class="btn" onclick="document.querySelectorAll('#rep details').forEach(d=>d.open=false)">Свернуть</button></div>
+
+<details open><summary>1. Введение: что такое цифровое образование</summary>
+<p>Цифровое образование — это организация учебного процесса с опорой на информационно-коммуникационные технологии (ИКТ): электронные среды, онлайн-курсы, мультимедиа, облачные сервисы, аналитику данных и искусственный интеллект. Его цель — не просто «перенести учебник в экран», а изменить сам способ обучения: сделать его персональным, доступным, практико-ориентированным и непрерывным.</p>
+<p>Актуальность темы связана с тремя факторами: быстрым устареванием знаний, ростом доли дистанционных форматов после 2020 года и запросом работодателей на цифровые компетенции. В России направление закреплено в национальных проектах («Образование», «Цифровая экономика») и в программах цифровой трансформации вузов и школ.</p></details>
+
+<details><summary>2. История развития технологий обучения</summary>
+<div class="sc"><table>
+<tr><th>Период</th><th>Этап</th><th>Что появилось</th></tr>
+<tr><td>1960–70-е</td><td>Программированное обучение</td><td>Обучающие машины, первые компьютерные тренажёры (PLATO)</td></tr>
+<tr><td>1980-е</td><td>Персональный компьютер</td><td>Обучающие программы, компьютерные классы</td></tr>
+<tr><td>1990-е</td><td>Интернет</td><td>Электронная почта, сайты, дистанционное обучение, первые LMS</td></tr>
+<tr><td>2000-е</td><td>Веб 2.0</td><td>Moodle, Wikipedia, блоги, видеолекции, электронные библиотеки</td></tr>
+<tr><td>2010-е</td><td>МООК и мобильность</td><td>Coursera, edX, Stepik, «Открытое образование», мобильные приложения</td></tr>
+<tr><td>2020-е</td><td>Данные и ИИ</td><td>Массовое онлайн-обучение, learning analytics, адаптивные платформы, ИИ-ассистенты</td></tr>
+</table></div></details>
+
+<details><summary>3. Основные технологии и инструменты</summary>
+<ul>
+<li><b>LMS (системы управления обучением)</b> — Moodle, Google Classroom, «Сферум», СДО вуза: курсы, задания, оценки, форум.</li>
+<li><b>Онлайн-курсы и МООК</b> — открытые массовые курсы с видео, тестами и сертификатами.</li>
+<li><b>Видеоконференции</b> — Zoom, Telemost, Яндекс.Телемост, Microsoft Teams для синхронных занятий.</li>
+<li><b>Облачные сервисы</b> — Google Workspace, Яндекс 360, совместная работа над документами в реальном времени.</li>
+<li><b>Интерактивные платформы</b> — Kahoot, Quizizz, Mentimeter, LearningApps: опросы, квизы, игровые механики.</li>
+<li><b>Конструкторы сайтов и лонгридов</b> — Tilda, Canva, Genially для создания учебных материалов.</li>
+<li><b>AR/VR</b> — виртуальные лаборатории, экскурсии, тренажёры для опасных или дорогих процессов.</li>
+<li><b>Искусственный интеллект</b> — чат-боты-тьюторы, генерация заданий, автоматическая проверка, адаптивные траектории.</li>
+</ul></details>
+
+<details><summary>4. Форматы обучения: очное, онлайн, смешанное</summary>
+<p><b>Синхронное</b> обучение проходит в реальном времени (вебинар, видеолекция), <b>асинхронное</b> — в удобное время (записи, задания в LMS). <b>Смешанное (blended)</b> сочетает очные занятия и онлайн-компоненты. Популярна модель <b>«перевёрнутого класса»</b>: теорию студент изучает дома по видео, а на занятии разбирает практику и вопросы с преподавателем.</p>
+<p>Ещё один тренд — <b>микрообучение</b>: короткие фрагменты по 5–10 минут, удобные для мобильных устройств и лучше удерживающие внимание.</p></details>
+
+<details><summary>5. Преимущества цифрового образования</summary>
+<ul>
+<li>Доступность: учиться можно из любой точки, в том числе в отдалённых регионах — например, в Туве.</li>
+<li>Гибкость: свой темп, время и траектория.</li>
+<li>Наглядность: видео, симуляции, интерактив повышают понимание.</li>
+<li>Быстрая обратная связь: автоматические тесты и аналитика прогресса.</li>
+<li>Экономия ресурсов и масштабируемость.</li>
+<li>Развитие цифровых навыков, нужных в профессиях будущего.</li>
+</ul></details>
+
+<details><summary>6. Проблемы и риски</summary>
+<ul>
+<li><b>Цифровое неравенство:</b> разный доступ к интернету и устройствам.</li>
+<li><b>Мотивация и самоорганизация:</b> высокий процент отсева на МООК.</li>
+<li><b>Качество контента:</b> не всякий онлайн-курс методически выверен.</li>
+<li><b>Академическая честность:</b> списывание, использование ИИ без указания источника.</li>
+<li><b>Защита данных:</b> персональные данные обучающихся требуют защиты (ФЗ-152).</li>
+<li><b>Здоровье:</b> нагрузка на зрение, малоподвижность, информационная перегрузка.</li>
+<li><b>Недостаток живого общения</b> и «выгорание» от экранного времени.</li>
+</ul></details>
+
+<details><summary>7. Искусственный интеллект в образовании</summary>
+<p>ИИ используется для персонализации (подбор заданий по уровню), автоматизации проверки, создания учебных материалов, перевода и транскрибации, поддержки людей с особыми образовательными потребностями. Важно относиться к нему как к помощнику: результаты нужно проверять, а использование — раскрывать. Задача педагога смещается от «передачи информации» к проектированию обучения и развитию критического мышления.</p></details>
+
+<details><summary>8. Цифровая грамотность и компетенции</summary>
+<p>Современный человек должен уметь: искать и оценивать информацию, работать с данными, создавать цифровой контент, безопасно общаться онлайн, защищать устройства и аккаунты, решать задачи с помощью цифровых инструментов. Для педагога к этому добавляется цифровая дидактика — умение выбирать технологию под учебную цель, а не наоборот.</p></details>
+
+<details><summary>9. Практика: как внедрить технологию в занятие (мини-модель)</summary>
+<ol>
+<li>Сформулировать учебную цель и результат.</li>
+<li>Выбрать формат (синхронный/асинхронный/смешанный).</li>
+<li>Подобрать инструмент (LMS, квиз, лонгрид, видео).</li>
+<li>Подготовить материалы и критерии оценивания.</li>
+<li>Провести пилот на небольшой группе.</li>
+<li>Собрать обратную связь и улучшить.</li>
+</ol>
+<p>Для молодёжных и общественных организаций эта схема подходит так же: онлайн-школы волонтёров, обучающие чаты, опросы и дистанционные конкурсы.</p></details>
+
+<details><summary>10. Тенденции и перспективы</summary>
+<ul><li>Персонализированные образовательные траектории и цифровой профиль обучающегося.</li><li>Иммерсивные технологии (AR/VR) и симуляторы.</li><li>Геймификация и микрообучение.</li><li>Аналитика данных и ранняя помощь тем, кто отстаёт.</li><li>Микроквалификации и цифровые сертификаты.</li><li>Непрерывное образование на протяжении всей жизни.</li></ul></details>
+
+<details><summary>11. Заключение</summary>
+<p>Цифровые технологии не заменяют учителя и живое общение, а расширяют возможности образования. Наилучший результат даёт сочетание: продуманная методика, качественный контент, безопасная среда и мотивированный обучающийся. Умение выбирать и грамотно применять цифровые инструменты — ключевая компетенция педагога и руководителя образовательных проектов XXI века.</p></details>
+
+<details><summary>Список использованных направлений и источников</summary>
+<ol><li>Национальный проект «Образование» и федеральный проект «Цифровая образовательная среда».</li><li>Федеральный закон № 273-ФЗ «Об образовании в Российской Федерации».</li><li>Платформы: Moodle, Stepik, «Открытое образование», Coursera.</li><li>Научно-методическая литература по информатизации образования и цифровой дидактике.</li></ol>
+<p><i>Перед сдачей сверьте источники с требованиями вашего преподавателя.</i></p></details>
+</section>
+
+<section id="sl">
+<h2>Презентация</h2>
+<div class="stage" id="stage"></div>
+<div class="bar"><i id="pb"></i></div>
+<div class="ctl"><button class="btn" id="pv">← Назад</button><span id="pn"></span><button class="btn" id="nx">Далее →</button></div>
+<p style="color:var(--mut);font-size:14px">Можно листать стрелками на клавиатуре.</p>
+</section>
+
+<section id="qz">
+<h2>Интерактивный тест</h2>
+<div class="card" id="qbox"></div>
+</section>
+
+<section id="gl">
+<h2>Глоссарий</h2>
+<input type="text" id="q" placeholder="Поиск термина…">
+<div id="gb"></div>
+</section>
+</main>
+<footer>© Дежит Денис Мартович · Технологии цифрового образования</footer>
+
+<script>
+var tabs=document.querySelectorAll('#nav button');
+function show(t){tabs.forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===t)});window.scrollTo(0,0)}
+tabs.forEach(function(b){b.onclick=function(){show(b.dataset.t)}});
+
+var S=[
+['Технологии цифрового образования','Презентация<br><b>Дежит Денис Мартович</b>'],
+['Что такое цифровое образование','<ul><li>Обучение с опорой на ИКТ и данные</li><li>Персонализация, доступность, непрерывность</li><li>Не перенос учебника на экран, а новая методика</li></ul>'],
+['История','<ul><li>1960-е: обучающие машины</li><li>1990-е: Интернет и первые LMS</li><li>2010-е: МООК и мобильное обучение</li><li>2020-е: аналитика данных и ИИ</li></ul>'],
+['Основные инструменты','<ul><li>LMS: Moodle, Google Classroom</li><li>МООК: Stepik, Coursera</li><li>Квизы: Kahoot, Quizizz</li><li>Tilda, Canva, Genially</li><li>AR/VR и ИИ-ассистенты</li></ul>'],
+['Форматы обучения','<ul><li>Синхронное и асинхронное</li><li>Смешанное обучение</li><li>Перевёрнутый класс</li><li>Микрообучение</li></ul>'],
+['Преимущества','<ul><li>Доступность из любой точки</li><li>Гибкость и свой темп</li><li>Наглядность и интерактив</li><li>Быстрая обратная связь</li></ul>'],
+['Риски','<ul><li>Цифровое неравенство</li><li>Низкая мотивация, отсев</li><li>Защита персональных данных</li><li>Академическая честность</li></ul>'],
+['ИИ в образовании','<ul><li>Персональные траектории</li><li>Автопроверка и генерация заданий</li><li>Поддержка инклюзии</li><li>Проверка результатов обязательна</li></ul>'],
+['Перспективы','<ul><li>AR/VR-симуляторы</li><li>Геймификация</li><li>Цифровой профиль обучающегося</li><li>Образование на протяжении жизни</li></ul>'],
+['Выводы','<ul><li>Технология — помощник, а не замена педагога</li><li>Важны методика, контент, безопасность</li><li>Цифровая грамотность — ключевая компетенция</li></ul><p><b>Спасибо за внимание!</b></p>']
+],i=0;
+function draw(){var s=S[i];document.getElementById('stage').innerHTML='<h2>'+s[0]+'</h2>'+s[1];document.getElementById('pn').textContent=(i+1)+' / '+S.length;document.getElementById('pb').style.width=((i+1)/S.length*100)+'%';document.getElementById('pv').disabled=i===0;document.getElementById('nx').disabled=i===S.length-1}
+function go(d){i=Math.max(0,Math.min(S.length-1,i+d));draw()}
+document.getElementById('pv').onclick=function(){go(-1)};document.getElementById('nx').onclick=function(){go(1)};
+document.addEventListener('keydown',function(e){if(document.getElementById('sl').classList.contains('on')){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)}});
+draw();
+
+var Q=[
+['Что такое LMS?',['Система управления обучением','Видеоредактор','Социальная сеть'],0],
+['Какая платформа относится к МООК?',['Stepik','Excel','Paint'],0],
+['«Перевёрнутый класс» — это когда…',['Теорию изучают дома, практику — на занятии','Занятия идут вечером','Учитель и ученик меняются местами'],0],
+['Что такое асинхронное обучение?',['В удобное для обучающегося время','Только в реальном времени','Только очно'],0],
+['Главный риск, связанный с неравным доступом к интернету?',['Цифровое неравенство','Геймификация','Микрообучение'],0],
+['Как правильно относиться к ИИ в обучении?',['Как к помощнику, результат проверять','Слепо доверять','Полностью запретить'],0],
+['Микрообучение — это…',['Короткие фрагменты 5–10 минут','Курс для малышей','Обучение в малых группах'],0]
+],qi=0,sc=0;
+function sh(a){var r=a.slice();for(var k=r.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=r[k];r[k]=r[j];r[j]=t}return r}
+function qdraw(){var b=document.getElementById('qbox');if(qi>=Q.length){b.innerHTML='<h3>Результат: '+sc+' из '+Q.length+'</h3><p>'+(sc>=6?'Отлично! Вы хорошо разобрались в теме.':sc>=4?'Хорошо, но стоит повторить доклад.':'Перечитайте доклад и попробуйте снова.')+'</p><button class="btn" id="rs">Пройти заново</button>';document.getElementById('rs').onclick=function(){qi=0;sc=0;qdraw()};return}
+var q=Q[qi],o=sh(q[1].map(function(t,k){return{t:t,c:k===q[2]}}));b.innerHTML='<p style="color:var(--mut)">Вопрос '+(qi+1)+' из '+Q.length+'</p><h3>'+q[0]+'</h3>';
+var done=false;o.forEach(function(x){var e=document.createElement('button');e.className='opt';e.textContent=x.t;e.onclick=function(){if(done)return;done=true;if(x.c){sc++;e.classList.add('ok')}else{e.classList.add('no');b.querySelectorAll('.opt').forEach(function(y,k){if(o[k].c)y.classList.add('ok')})}var n=document.createElement('button');n.className='btn';n.textContent='Дальше →';n.onclick=function(){qi++;qdraw()};b.appendChild(n)};b.appendChild(e)})}
+qdraw();
+
+var G=[['LMS','Система управления обучением: курсы, задания, оценки (Moodle).'],['МООК','Массовый открытый онлайн-курс.'],['Синхронное обучение','Занятие в реальном времени (вебинар).'],['Асинхронное обучение','Обучение в удобное время по записям и заданиям.'],['Blended learning','Смешанное обучение: очное + онлайн.'],['Перевёрнутый класс','Теория дома, практика на занятии.'],['Микрообучение','Короткие учебные фрагменты по 5–10 минут.'],['Геймификация','Игровые механики в обучении: баллы, уровни, рейтинги.'],['Learning analytics','Анализ данных об обучении для улучшения результатов.'],['Адаптивное обучение','Подстройка материала под уровень обучающегося.'],['AR/VR','Дополненная и виртуальная реальность.'],['Цифровой след','Данные, остающиеся после действий в сети.'],['Цифровое неравенство','Разный доступ к технологиям и интернету.'],['ИКТ','Информационно-коммуникационные технологии.']];
+function gd(){var v=document.getElementById('q').value.toLowerCase(),h='';G.forEach(function(g){if((g[0]+g[1]).toLowerCase().indexOf(v)>-1)h+='<div class="card"><span class="tag">'+g[0]+'</span>'+g[1]+'</div>'});document.getElementById('gb').innerHTML=h||'<p>Ничего не найдено.</p>'}
+document.getElementById('q').oninput=gd;gd();
+</script>
+</body>
+</html>
